@@ -1,0 +1,22 @@
+-- Sample data (created_by left NULL). Runs on `supabase db reset`.
+insert into public.announcements (title, summary, body, track, batch, priority, status) values
+('Welcome to the Internship Program',
+ 'Kick-off details for all interns.',
+ 'Welcome aboard! Please join the orientation call and read the project guidelines on the portal.',
+ null, null, 'high', 'published'),
+('Backend Track: Supabase Workshop',
+ 'Hands-on session on RLS and Edge Functions.',
+ 'Workshop covers schema design, RLS policies and deploying Edge Functions. Bring your laptop.',
+ 'Backend Development', 'Batch-1', 'normal', 'published'),
+('Final Submission Deadline',
+ 'Submit your project through the portal.',
+ 'All projects must be submitted with source code, screenshots and documentation before the deadline.',
+ null, null, 'urgent', 'published'),
+('Frontend Track: Design Review (Draft)',
+ 'Upcoming design review.',
+ 'Draft announcement - schedule to be confirmed.',
+ 'Frontend Development', 'Batch-1', 'low', 'draft'),
+('Old Orientation Notice',
+ 'Superseded notice.',
+ 'This notice has been replaced by the welcome announcement.',
+ null, null, 'low', 'archived');
